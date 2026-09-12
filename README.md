@@ -5,7 +5,7 @@
   
 <br><b>Not only engaged with programming languages...</b>
 <div>
-  🇧🇷 Native&nbsp;&nbsp;|&nbsp;&nbsp;🇺🇸 Advanced&nbsp;&nbsp;|&nbsp;&nbsp;🇯🇵 Intermediate&nbsp;&nbsp;|&nbsp;&nbsp;🇪🇸 Beginner |&nbsp;&nbsp;🇩🇪 Beginner (Studying)
+  🇧🇷 Native&nbsp;&nbsp;|&nbsp;&nbsp;🇺🇸 Advanced&nbsp;&nbsp;|&nbsp;&nbsp;🇯🇵 Intermediate&nbsp;&nbsp;|&nbsp;&nbsp;🇨🇳 Beginner (Studying)
 </div>
 
 ##
